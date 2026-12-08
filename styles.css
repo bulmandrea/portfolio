@@ -873,6 +873,23 @@
         max-width: 56ch
     }
 
+    .panel-in .btn {
+        justify-self: start;
+        align-self: start
+    }
+
+    .panel-in .shot {
+        grid-column: 1/-1;
+        max-width: 720px;
+        border: 1px solid var(--line)
+    }
+
+    .panel-in .shot img {
+        display: block;
+        width: 100%;
+        height: auto
+    }
+
     .chips {
         display: flex;
         flex-wrap: wrap;
@@ -1188,6 +1205,17 @@
 
         .logo span.nm {
             display: none
+        }
+
+        .nav-in .btn span {
+            display: none
+        }
+
+        .nav-in .btn {
+            justify-content: center;
+            min-width: 44px;
+            height: 44px;
+            padding: 0
         }
     }
 
